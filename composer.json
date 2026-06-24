@@ -24,7 +24,7 @@
 	},
 	"autoload-dev": {
 		"psr-4": {
-			"ComponoKit\\ErrorHandlers\\Sentry\\Tests\\": "tests/"
+			"ComponoKit\\ErrorHandlers\\Files\\Tests\\": "tests/"
 		}
 	}
 }
